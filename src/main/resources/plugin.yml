@@ -1,0 +1,26 @@
+name: TerraGuard
+version: '${project.version}'
+main: com.terraGuard.TerraGuard
+api-version: '1.21'
+description: Earth-powered land claiming with biome auras and earth powers
+authors: [TerraGuard]
+
+commands:
+  terra:
+    description: TerraGuard main command
+    usage: /terra <claim|unclaim|list|info|staff>
+    aliases: [tg, terraguard]
+
+permissions:
+  terraguard.claim:
+    description: Allows claiming land
+    default: true
+  terraguard.unclaim:
+    description: Allows unclaiming land
+    default: true
+  terraguard.staff:
+    description: Allows obtaining the Earth Staff
+    default: true
+  terraguard.admin:
+    description: Admin override for all claims
+    default: op

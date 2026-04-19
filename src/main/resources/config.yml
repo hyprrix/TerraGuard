@@ -1,0 +1,66 @@
+# TerraGuard Configuration
+# Earth-powered land claiming plugin
+
+claims:
+  # Maximum number of claims per player
+  max-claims-per-player: 5
+  # Minimum claim size (blocks)
+  min-claim-size: 25
+  # Maximum claim size (blocks)
+  max-claim-size: 10000
+
+nature-protection:
+  # Prevent explosions from damaging blocks in claims
+  block-explosions: true
+  # Prevent mob griefing (endermen, creepers, etc.)
+  block-mob-grief: true
+  # Prevent fire spread in claims
+  block-fire-spread: true
+  # Prevent piston pushing into claims
+  block-pistons: true
+
+biome-auras:
+  enabled: true
+  # Duration of potion effects in seconds (refreshed every 3s)
+  effect-duration: 5
+  effects:
+    forest: SPEED
+    birch_forest: SPEED
+    dark_forest: NIGHT_VISION
+    plains: JUMP_BOOST
+    desert: FIRE_RESISTANCE
+    badlands: FIRE_RESISTANCE
+    ocean: WATER_BREATHING
+    deep_ocean: WATER_BREATHING
+    cold_ocean: WATER_BREATHING
+    river: WATER_BREATHING
+    swamp: REGENERATION
+    mangrove_swamp: REGENERATION
+    jungle: HASTE
+    bamboo_jungle: HASTE
+    savanna: STRENGTH
+    mountains: RESISTANCE
+    snowy_plains: SLOW_FALLING
+    taiga: SPEED
+
+earth-staff:
+  # Earthquake shockwave radius
+  shockwave-radius: 5
+  # Shockwave upward launch power
+  launch-power: 0.8
+  # Cooldown in seconds
+  cooldown: 10
+  # Particles per pulse
+  particles: 60
+
+claim-planting:
+  enabled: true
+  # How often to attempt growth (in minutes)
+  interval-minutes: 5
+  # Max trees/flowers per claim
+  max-growths-per-claim: 15
+  # Chance to grow something each interval (0.0 - 1.0)
+  growth-chance: 0.35
+
+messages:
+  prefix: "&2[&a🌍 Terra&2]&r "
